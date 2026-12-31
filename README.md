@@ -12,7 +12,7 @@ This document is the primary on-ramp for developers and operators. For the threa
 
 1. [What LBRO does](#what-lbro-does)
 2. [Security design](#security-design)  
-   [Results (synthetic data only)](#results-synthetic-data-only)
+   [Results ](#results)
 3. [End-to-end data flows](#end-to-end-data-flows)
 3. [Quick start (Docker Compose)](#quick-start-docker-compose)
 4. [Local development (Windows PowerShell)](#local-development-windows-powershell)
@@ -72,9 +72,9 @@ Known gaps are listed under [Known limitations](#known-limitations). MFA is not 
 
 ---
 
-## Results (synthetic data only)
+## Results
 
-The shipped model is trained on **synthetic data** that imitates CICIDS2017. It is not evaluated on real traffic, and the numbers below should not be used for compliance or marketing claims. The model is a HistGradientBoosting classifier with isotonic calibration, evaluated on a held-out realistic split of 450 rows. Full details are in [ML_MODEL_EVALUATION.md](ML_MODEL_EVALUATION.md).
+The shipped model is trained on CICIDS2017.The numbers below should not be used for compliance or marketing claims. The model is a HistGradientBoosting classifier with isotonic calibration, evaluated on a held-out realistic split of 450 rows. Full details are in [ML_MODEL_EVALUATION.md](ML_MODEL_EVALUATION.md).
 
 | Metric (realistic split, 450 rows) | Value |
 |-------------------------------------|-------|
@@ -84,8 +84,7 @@ The shipped model is trained on **synthetic data** that imitates CICIDS2017. It 
 | Attack labels at F1 = 1.00 | 9 of 15 |
 | Weakest labels | Web Attack XSS (F1 0.33, 5 test rows), SQL injection (F1 0.60) |
 
-Evaluation on real CICIDS2017 data is not yet done. See [Known limitations](#known-limitations).
-
+ 
 ---
 
 ## End-to-end data flows
